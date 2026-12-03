@@ -53,3 +53,6 @@ brew "curl"
 brew "fzf"
 # LLVM's OpenMP runtime library
 brew "libomp"
+# iOS / Android app builds
+brew "cocoapods"
+cask "android-studio"
